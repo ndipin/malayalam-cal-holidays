@@ -1,0 +1,65 @@
+# Kerala holidays for 2026 and 2027. Other years are worked out by rule (HolidayRules.kt).
+# To change holidays on phones, edit a copy of this file, move the "updated" date forward and publish it
+# at HOLIDAYS_URL. No commas inside names. A year in the published file replaces that year in the app.
+# updated: 2026-12-12
+# 2026: the government list as reported by Onmanorama on 29 October 2025.
+# 2027: Kerala Gazette No. 2801, G.O. (P) No. 20/2026/GAD (Negotiable Instruments Act holidays), except the
+# rows marked "office": government office holidays from govtcalendar.org, which Manorama also marks.
+# "moon" means the date can move with the sighting of the moon. "festival" matches Festival in the engine.
+date,festival,english,malayalam,note
+2026-01-02,,Mannam Jayanthi,മന്നം ജയന്തി,
+2026-01-26,,Republic Day,റിപ്പബ്ലിക് ദിനം,
+2026-02-15,SIVARATHRI,Maha Sivarathri,മഹാ ശിവരാത്രി,
+2026-03-20,,Id-ul-Fitr,ഈദുൽ ഫിത്ർ,moon
+2026-04-02,MAUNDY_THURSDAY,Maundy Thursday,പെസഹാ വ്യാഴം,
+2026-04-03,GOOD_FRIDAY,Good Friday,ദുഃഖവെള്ളി,
+2026-04-05,EASTER,Easter,ഈസ്റ്റർ,
+2026-04-14,,Dr. Ambedkar Jayanthi,ഡോ. അംബേദ്കർ ജയന്തി,
+2026-04-15,VISHU,Vishu,വിഷു,
+2026-05-01,,May Day,മേയ് ദിനം,
+2026-05-27,,Id-ul-Adha (Bakrid),ബക്രീദ്,moon
+2026-06-25,,Muharram,മുഹറം,office moon
+2026-08-12,KARKIDAKA_VAVU,Karkidaka Vavu,കർക്കടക വാവ്,office
+2026-08-15,,Independence Day,സ്വാതന്ത്ര്യ ദിനം,
+2026-08-25,UTHRADAM,First Onam,ഒന്നാം ഓണം,
+2026-08-25,,Milad-i-Sherif,നബിദിനം,moon
+2026-08-26,THIRUVONAM,Thiruvonam,തിരുവോണം,
+2026-08-27,THIRD_ONAM,Third Onam,മൂന്നാം ഓണം,office
+2026-08-28,FOURTH_ONAM,Fourth Onam,നാലാം ഓണം,office
+2026-08-28,GURU_JAYANTHI,Sree Narayana Guru Jayanthi,ശ്രീനാരായണ ഗുരു ജയന്തി,
+2026-08-28,,Ayyankali Jayanthi,അയ്യങ്കാളി ജയന്തി,
+2026-09-04,ASHTAMI_ROHINI,Sreekrishna Jayanthi,ശ്രീകൃഷ്ണ ജയന്തി,
+2026-09-21,GURU_SAMADHI,Sree Narayana Guru Samadhi,ശ്രീനാരായണ ഗുരു സമാധി,
+2026-10-02,,Gandhi Jayanthi,ഗാന്ധി ജയന്തി,
+2026-10-20,MAHANAVAMI,Mahanavami,മഹാനവമി,
+2026-10-21,VIJAYADASAMI,Vijayadasami,വിജയദശമി,
+2026-11-08,DEEPAVALI,Deepavali,ദീപാവലി,
+2026-12-25,CHRISTMAS,Christmas,ക്രിസ്മസ്,
+2027-01-02,,Mannam Jayanthi,മന്നം ജയന്തി,
+2027-01-26,,Republic Day,റിപ്പബ്ലിക് ദിനം,
+2027-03-06,SIVARATHRI,Maha Sivarathri,മഹാ ശിവരാത്രി,
+2027-03-10,,Id-ul-Fitr,ഈദുൽ ഫിത്ർ,moon
+2027-03-25,MAUNDY_THURSDAY,Maundy Thursday,പെസഹാ വ്യാഴം,
+2027-03-26,GOOD_FRIDAY,Good Friday,ദുഃഖവെള്ളി,
+2027-03-28,EASTER,Easter,ഈസ്റ്റർ,
+2027-04-14,,Dr. Ambedkar Jayanthi,ഡോ. അംബേദ്കർ ജയന്തി,
+2027-04-15,VISHU,Vishu,വിഷു,
+2027-05-01,,May Day,മേയ് ദിനം,
+2027-05-17,,Id-ul-Adha (Bakrid),ബക്രീദ്,moon
+2027-06-15,,Muharram,മുഹറം,office moon
+2027-08-02,KARKIDAKA_VAVU,Karkidaka Vavu,കർക്കടക വാവ്,office
+2027-08-14,,Milad-i-Sherif,നബിദിനം,moon
+2027-08-15,,Independence Day,സ്വാതന്ത്ര്യ ദിനം,
+2027-08-24,ASHTAMI_ROHINI,Sreekrishna Jayanthi,ശ്രീകൃഷ്ണ ജയന്തി,
+2027-08-28,,Ayyankali Jayanthi,അയ്യങ്കാളി ജയന്തി,
+2027-09-11,UTHRADAM,First Onam,ഒന്നാം ഓണം,
+2027-09-12,THIRUVONAM,Thiruvonam,തിരുവോണം,
+2027-09-13,THIRD_ONAM,Third Onam,മൂന്നാം ഓണം,office
+2027-09-14,FOURTH_ONAM,Fourth Onam,നാലാം ഓണം,office
+2027-09-15,GURU_JAYANTHI,Sree Narayana Guru Jayanthi,ശ്രീനാരായണ ഗുരു ജയന്തി,
+2027-09-22,GURU_SAMADHI,Sree Narayana Guru Samadhi,ശ്രീനാരായണ ഗുരു സമാധി,
+2027-10-02,,Gandhi Jayanthi,ഗാന്ധി ജയന്തി,
+2027-10-09,MAHANAVAMI,Mahanavami,മഹാനവമി,
+2027-10-10,VIJAYADASAMI,Vijayadasami,വിജയദശമി,
+2027-10-28,DEEPAVALI,Deepavali,ദീപാവലി,
+2027-12-25,CHRISTMAS,Christmas,ക്രിസ്മസ്,
